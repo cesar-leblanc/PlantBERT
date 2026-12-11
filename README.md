@@ -40,6 +40,8 @@ If you use this code for your work and wish to credit the authors, you can cite 
 ```
 This framework aims to leverage large language models to learn the "syntax" of plant species co-occurrence patterns. In particular, because `Pl@ntBERT` captures latent dependencies between species across diverse ecosystems, the framework can be used to identify the habitats of vegetation plots.
 
+Interested in using Pl@ntBERT for your project? I am happy to collaborate with researchers wishing to adapt our tool to their specific ecological contexts (e.g., geographical areas, regional floras, temporal periods, plant taxonomies, habitat systems). If you need assistance with the model or would like to explore its potential for your work, please feel free to contact me!
+
 ## 📚 Contents
 
 - [Contents](#-contents)
