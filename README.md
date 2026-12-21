@@ -333,7 +333,7 @@ If you plan to contribute new features, please first open an issue and discuss t
 ## 🚧 Structure
 
     .
-    ├── .github                                   -> GitHub-specific files
+    ├── .github                                   -> Files for GitHub
     │   ├── ISSUE_TEMPLATE                        -> Templates for issues
     │   │   ├── bug_report.md                     -> Bug report template
     │   │   └── feature_request.md                -> Feature request template
