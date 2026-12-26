@@ -339,7 +339,7 @@ If you plan to contribute new features, please first open an issue and discuss t
     │   │   └── feature_request.md                -> Feature request template
     │   └── pull_request_template.md              -> Pull request template
     ├── CODE_OF_CONDUCT.md                        -> Community guidelines
-    ├── CONTRIBUTING.md                           -> Contribution instructions
+    ├── CONTRIBUTING.md                           -> Instructions for contribution
     ├── Data                                      -> Data files
     │   ├── eunis_habitats.xlsx                   -> EUNIS habitat data
     │   ├── header_example.csv                    -> Header example file
