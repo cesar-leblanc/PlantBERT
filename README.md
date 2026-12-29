@@ -344,7 +344,7 @@ If you plan to contribute new features, please first open an issue and discuss t
     │   ├── eunis_habitats.xlsx                   -> EUNIS habitat data
     │   ├── header_example.csv                    -> Header example file
     │   └── species_example.csv                   -> Species example data
-    ├── Datasets                                  -> Vegetation datasets
+    ├── Datasets                                  -> Datasets for vegetation
     │   └── vegetation_plots_example.csv          -> Vegetation plots example data
     ├── Images                                    -> Image assets
     │   ├── commission.png                        -> Logo of Commission
